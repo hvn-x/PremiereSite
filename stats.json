@@ -1,11 +1,11 @@
 {
-  "titles": 12,
+  "titles": 13,
   "users": 1,
   "servers": 1,
-  "subscriptions": 12,
-  "releases": 16,
-  "alerts_sent": 12,
+  "subscriptions": 13,
+  "releases": 18,
+  "alerts_sent": 14,
   "reminders_sent": 0,
   "servers_online": 2,
-  "updated_at": 1796496147
+  "updated_at": 1796500144
 }
